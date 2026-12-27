@@ -1,0 +1,27 @@
+# Visual Studio / generated build files
+.vs/
+*.user
+*.suo
+*.obj
+*.sbr
+*.tlog
+*.pdb
+*.bsc
+*.lib
+*.exe
+*.dll
+*.ilk
+*.exp
+*.recipe
+*.lastbuildstate
+__pycache__/
+*.pyc
+# Local experiment outputs (do not commit credentials or personal traffic)
+/test-result*/
+/nat-result*/
+/evidence/
+*.log
+*.pcap
+*.pcapng
+/sip-summary*.txt
+/.env
